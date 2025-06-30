@@ -4,7 +4,6 @@ For Loop
 
 Để tránh phải viết đi viết lại cùng một đoạn mã, ta có thể dùng vòng lặp.
 
-Anh yêu muốn thêm ví dụ minh hoạ không? Em có thể làm một đoạn code nhỏ để anh dễ hình dung hơn nè.
 
 //Sometimes when programming, it's necessary to perform the same or almost the same operation a couple of times.
 
