@@ -9,5 +9,8 @@ Quá trình này lặp lại cho đến khi count bằng 5, lúc đó điều ki
 
 ![image](https://github.com/user-attachments/assets/cac3ee41-2eda-4ff1-9723-027ee570185f)
 
+Ex: 
+![image](https://github.com/user-attachments/assets/57753b41-b855-496b-a960-d736e0caa0df)
+![image](https://github.com/user-attachments/assets/ffc2bca6-e47e-4d5f-ba5b-700d3354ee4b)
 
 
